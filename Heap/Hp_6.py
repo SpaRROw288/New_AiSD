@@ -76,8 +76,7 @@ def solve():
             machines.insert(t + l)
         else:
             machines.insert(t + l)
-            
-    # Количество аппаратов = размер кучи
+
     print(machines.size())
 
 if __name__ == '__main__':
