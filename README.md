@@ -3,8 +3,8 @@
 ## Первый семестр 
 
   **Ссылки на лабораторные работы ниже**
-*[ДЕРЕВЬЯ](Tree_Finding) #Общая папка*
-*[Задание 1](Tree_Finding/T_F_1.py)*
+1. *[ДЕРЕВЬЯ](Tree_Finding) #Общая папка*
+2. *[Задание 1](Tree_Finding/T_F_1.py)*
 [Задание 2](Tree_Finding/T_F_2.py)
 [Задание 3](Tree_Finding/T_F_3.py)
 [Задание 4](Tree_Finding/T_F_4.py)
