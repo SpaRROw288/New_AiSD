@@ -27,7 +27,7 @@ def main():
                 dfs(u)
 
     dfs(1)
-    
+     
     if all(visited[1:]) and m == n - 1:
         print("YES")
     else:
@@ -35,3 +35,22 @@ def main():
 
 if __name__ == '__main__':
     main()
+
+
+import sys
+#Дерево — это связный граф без циклов.
+def solve():
+    input_data = sys.stdin.read().split()
+    if not input_data:
+        return
+        
+    n = int(input_data[0])
+    m = int(input_data[1])
+    
+    if m == n - 1:
+        print("YES")
+    else:
+        print("NO")
+
+if __name__ == "__main__":
+    solve()    

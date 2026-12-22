@@ -49,3 +49,39 @@ def main():
 
 if __name__ == '__main__':
     main()
+
+
+
+
+def bfs(start, n, adj):
+    visited = [False] * n 
+    dist = [-1] * n 
+
+    queue = deque([start])
+    visited[start] = True
+    dist[start] = 0
+
+    while queue: 
+        v = queue.popleft()
+        for u in adj[v]:
+            if not visited[u]:
+                visited[u] = True 
+                dist[u] = dist[v] + 1
+                queue.append(u)
+    return dist
+
+def bfs(start, n, adj):
+    visited = [False] * n
+    dist = [-1] * n 
+
+    queue = deque([start])
+    visited[start] = True
+    dist[start] = 0
+    while queue:
+        v = queue.popleft()
+        for  u in adj[u]:
+            if not visited[u]:
+                visited[u] = True 
+                dist[u] = dist[v] + 1
+                queue.append(u)
+    return dist 
